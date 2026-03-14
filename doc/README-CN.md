@@ -125,6 +125,7 @@
     -   Google Gemini Pro
     -   Ollama (启用对本地模型的访问，如 llama2、Mistral、Mixtral、codellama、vicuna、yi 和 solar)
     -   ChatGLM-6B
+    -   MiniMax (MiniMax-M2.5, MiniMax-M2.5-highspeed)
 
 -   **使用 Dall-E-3 生成图像**  
     :art: 使用 Dall-E-3 创建您想象中的图像。
